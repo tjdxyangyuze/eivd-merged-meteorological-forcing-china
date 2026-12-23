@@ -10,7 +10,7 @@ Python implementation of the Extended Double Instrumental Variable (EIVD) method
 
 This framework is developed for generating the dataset described in:
 
-> Yang, Y., Zhou, H., Tian, X., Ding, L., Hu, Y., & Dong, J. (2026). A 1980-2020 Daily Meteorological Dataset over China for Near-Surface Variables. *Scientific Data*.
+> Yang, Y., Zhou, H., Tian, X., Ding, L., Hu, Y., & Dong, J. . A 1980-2020 Daily Meteorological Dataset over China for Near-Surface Variables. *Scientific Data*.
 
 ## Features
 
